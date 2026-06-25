@@ -1,0 +1,102 @@
+# halaman untuk deteksi
+<!DOCTYPE html>
+<!-- Deklarasi tipe dokumen HTML5 -->
+<html lang="en">
+
+<head>
+    <!-- Set karakter encoding agar mendukung semua karakter -->
+    <meta charset="UTF-8">
+
+    <!-- Agar tampilan responsif di semua device -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul halaman di tab browser -->
+    <title>Detection</title>
+
+    <!-- Import font dari Google Fonts (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Menghilangkan favicon default error -->
+    <link rel="icon" href="data:,">
+
+    <!-- Menghubungkan file CSS eksternal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+
+        <!-- Logo aplikasi -->
+        <div class="logo">
+            Sign Language
+        </div>
+
+        <!-- Tombol kembali ke halaman utama -->
+        <a href="index.html" class="btn-secondary">
+            Back
+        </a>
+
+    </nav>
+
+    <!-- ================= DETECTION SECTION ================= -->
+    <section class="detect-section">
+
+        <!-- ================= KAMERA SECTION ================= -->
+        <div class="camera-container">
+
+            <!-- Elemen video untuk menampilkan kamera -->
+            <video id="video" autoplay playsinline></video>
+
+            <!-- Tombol kontrol kamera -->
+            <div class="button-group">
+
+                <!-- Tombol untuk mulai kamera dan deteksi -->
+                <button class="btn-primary" id="startBtn">
+                    Start
+                </button>
+
+                <!-- Tombol untuk menghentikan kamera -->
+                <button class="btn-danger" id="stopBtn">
+                    Stop
+                </button>
+
+            </div>
+        </div>
+
+        <!-- ================= RESULT SECTION ================= -->
+        <div class="result-container">
+
+            <!-- Judul hasil deteksi -->
+            <h2>Detection Result</h2>
+
+            <!-- Hasil prediksi huruf/kata -->
+            <div class="result-box">
+                <p class="label">Prediction</p>
+                <h3 id="prediction">-</h3>
+            </div>
+
+            <!-- Nilai kepercayaan (confidence) -->
+            <div class="result-box">
+                <p class="label">Confidence</p>
+                <h3 id="confidence">0%</h3>
+            </div>
+
+            <!-- Hasil kalimat gabungan -->
+            <div class="result-box">
+                <p class="label">Sentence</p>
+                <h3 id="sentence">
+                    Belum ada Hasil
+                </h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+/* ================= HTML DOCUMENT ================= */
+/* Menentukan bahwa file ini menggunakan HTML5 */
+<!DOCTYPE html>
+
+<html>
+<head>
+
+    <!-- Judul halaman yang muncul di tab browser -->
+    <title>Hand Sign Recognition</title>
+
+    <!-- Menghubungkan CSS dari folder static Flask -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<!-- ================= HERO SECTION ================= -->
+<!-- Bagian utama (landing page) -->
+<section class="hero">
+
+    <!-- Judul utama website -->
+    <h1>Hand Sign Recognition System</h1>
+
+    <!-- Deskripsi sistem -->
+    <p>
+        A real-time computer vision system that detects hand signs using
+        machine learning and camera input.
+    </p>
+
+    <!-- Tombol aksi utama -->
+    <div class="buttons">
+
+        <!-- Tombol ke halaman deteksi -->
+        <a href="/detect" class="btn primary">Start Recognition</a>
+
+        <!-- Tombol scroll ke section about -->
+        <a href="#about" class="btn secondary">Learn More</a>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<!-- Penjelasan tentang sistem -->
+<section id="about" class="section">
+
+    <h2>About System</h2>
+
+    <p>
+        This project uses computer vision and machine learning to recognize
+        hand gestures in real time through webcam input.
+    </p>
+
+</section>
+
+<!-- ================= WORKFLOW SECTION ================= -->
+<!-- Menjelaskan alur proses sistem -->
+<section class="section dark">
+
+    <h2>Processing Flow</h2>
+
+    <!-- Grid langkah-langkah proses -->
+    <div class="grid">
+
+        <!-- Tahap 1 -->
+        <div class="card">Capture Hand</div>
+
+        <!-- Tahap 2 -->
+        <div class="card">Extract Landmarks</div>
+
+        <!-- Tahap 3 -->
+        <div class="card">Predict Gesture</div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURES SECTION ================= -->
+<!-- Menampilkan fitur sistem -->
+<section class="section">
+
+    <h2>Features</h2>
+
+    <!-- Grid fitur -->
+    <div class="grid">
+
+        <div class="card">Real-Time Detection</div>
+        <div class="card">AI Prediction</div>
+        <div class="card">Web-Based System</div>
+        <div class="card">Multi Gesture Support</div>
+
+    </div>
+
+    <!-- Tombol menuju halaman deteksi -->
+    <a href="/detect" class="btn primary">Open Live Camera</a>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<!-- Bagian bawah website -->
+<footer>
+    <p>AI Hand Sign Recognition Project</p>
+</footer>
+
+</body>
+</html>

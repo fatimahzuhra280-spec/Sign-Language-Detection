@@ -1,0 +1,150 @@
+# halaman utama
+// Menentukan tipe dokumen HTML5
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+    <!-- Encoding karakter agar mendukung semua simbol -->
+    <meta charset="UTF-8">
+
+    <!-- Membuat halaman responsive di perangkat mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul tab browser -->
+    <title>Sign Language Detection</title>
+
+    <!-- Preconnect untuk mempercepat load font dari Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Import font Poppins dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon website (dibuat kosong agar tidak error favicon) -->
+    <link rel="icon" href="data:,">
+
+    <!-- Menghubungkan file CSS eksternal -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <!-- Bagian menu navigasi atas website -->
+    <nav class="navbar">
+
+        <!-- Logo website -->
+        <div class="logo">
+            Sign Language
+        </div>
+
+        <!-- Menu navigasi -->
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="detect.html">Detection</a></li>
+        </ul>
+
+        <!-- Tombol utama untuk membuka aplikasi -->
+        <a href="detect.html" class="btn-primary">
+            Launch App
+        </a>
+
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <!-- Bagian utama landing page -->
+    <section class="hero">
+
+        <!-- Bagian kiri (teks utama) -->
+        <div class="hero-left">
+
+            <!-- Sub judul -->
+            <p class="subtitle">
+                AI POWERED SIGN LANGUAGE TRANSLATION
+            </p>
+
+            <!-- Judul utama -->
+            <h1>
+                Translate Sign Language <span>Instantly</span>
+            </h1>
+
+            <!-- Deskripsi website -->
+            <p class="description">
+                Website pendeteksi bahasa isyarat secara realtime menggunakan Artificial Intelligence untuk membantu komunikasi bagi penyandang tunarungu.
+            </p>
+
+            <!-- Tombol aksi -->
+            <div class="hero-buttons">
+
+                <!-- Tombol mulai deteksi -->
+                <a href="detect.html" class="btn-primary">
+                    Start Detection
+                </a>
+
+                <!-- Tombol ke fitur -->
+                <a href="#features" class="btn-secondary">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Bagian kanan (gambar hero) -->
+        <div class="hero-right">
+
+            <!-- Card gambar -->
+            <div class="hero-card">
+
+                <!-- Gambar ilustrasi -->
+                <img src="assets/images/gambar6.png" alt="Sign Language">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES SECTION ================= -->
+    <!-- Penjelasan cara kerja sistem -->
+    <section class="features" id="features">
+
+        <!-- Judul section -->
+        <h2>How It Works</h2>
+
+        <!-- Container card fitur -->
+        <div class="feature-container">
+
+            <!-- Fitur 1 -->
+            <div class="feature-card">
+                <h3>1. Capture</h3>
+                <p>
+                    Sistem membuka kamera secara realtime untuk mendeteksi gerakan tangan pengguna.
+                </p>
+            </div>
+
+            <!-- Fitur 2 -->
+            <div class="feature-card">
+                <h3>2. Process</h3>
+                <p>
+                    AI akan memproses gesture tangan menggunakan Machine Learning dan Computer Vision.
+                </p>
+            </div>
+
+            <!-- Fitur 3 -->
+            <div class="feature-card">
+                <h3>3. Translate</h3>
+                <p>
+                    Hasil deteksi akan ditampilkan menjadi teks secara realtime pada website.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

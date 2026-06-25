@@ -1,0 +1,254 @@
+/* Reset semua elemen */
+* {
+    margin: 0; /* hilangkan jarak luar default */
+    padding: 0; /* hilangkan jarak dalam default */
+    box-sizing: border-box; /* ukuran elemen termasuk padding & border */
+}
+
+/* Style utama halaman */
+body {
+    font-family: 'Poppins', sans-serif; /* font utama website */
+    background: #f5f5f0; /* warna background krem */
+    color: #344e41; /* warna teks utama */
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    width: 100%; /* lebar penuh layar */
+    padding: 20px 8%; /* jarak dalam atas-bawah 20px, kiri-kanan 8% */
+    display: flex; /* layout flex */
+    justify-content: space-between; /* logo kiri, menu kanan */
+    align-items: center; /* posisi vertikal rata tengah */
+}
+
+/* Logo website */
+.logo {
+    font-size: 22px; /* ukuran teks logo */
+    font-weight: 700; /* tebal font */
+}
+
+/* Menu navigasi */
+.nav-links {
+    display: flex; /* menu sejajar horizontal */
+    list-style: none; /* hilangkan bullet */
+    gap: 30px; /* jarak antar menu */
+}
+
+/* Link menu */
+.nav-links a {
+    text-decoration: none; /* hilangkan underline */
+    color: #344e41; /* warna teks */
+    font-weight: 500; /* ketebalan font */
+}
+
+/* ================= BUTTON ================= */
+
+/* Tombol utama */
+.btn-primary {
+    background: #a3b18a; /* warna hijau sage */
+    color: white; /* warna teks putih */
+    padding: 12px 24px; /* ruang dalam tombol */
+    border-radius: 12px; /* sudut membulat */
+    border: none; /* tanpa border */
+    cursor: pointer; /* kursor pointer saat hover */
+    font-family: 'Poppins', sans-serif; /* font tombol */
+}
+
+/* Tombol sekunder */
+.btn-secondary {
+    border: 2px solid #a3b18a; /* border hijau sage */
+    color: #a3b18a; /* warna teks hijau */
+    background: white; /* background putih */
+    padding: 12px 24px; /* ruang dalam */
+    border-radius: 12px; /* sudut melengkung */
+    cursor: pointer; /* pointer saat hover */
+}
+
+/* Tombol bahaya (delete / stop) */
+.btn-danger {
+    background: #DC2626; /* merah */
+    color: white; /* teks putih */
+    padding: 12px 24px; /* ruang tombol */
+    border-radius: 12px; /* sudut rounded */
+    border: none; /* tanpa border */
+    cursor: pointer; /* pointer */
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    min-height: 85vh; /* tinggi minimal 85% layar */
+    display: flex; /* layout flex */
+    align-items: center; /* vertical center */
+    justify-content: space-between; /* kiri kanan terpisah */
+    padding: 0 8%; /* jarak kiri kanan */
+    gap: 50px; /* jarak antar elemen */
+}
+
+/* bagian kiri hero */
+.hero-left {
+    flex: 1; /* ambil 1 bagian ruang */
+}
+
+/* teks kecil di hero */
+.subtitle {
+    color: #a3b18a; /* warna hijau sage */
+    margin-bottom: 15px; /* jarak bawah */
+    font-weight: 600; /* semi tebal */
+}
+
+/* judul utama */
+.hero-left h1 {
+    font-size: 60px; /* ukuran besar */
+    line-height: 1.2; /* jarak antar baris */
+    margin-bottom: 20px; /* jarak bawah */
+}
+
+/* teks highlight */
+.hero-left span {
+    color: #a3b18a; /* warna hijau */
+}
+
+/* deskripsi */
+.description {
+    font-size: 18px; /* ukuran teks */
+    line-height: 1.8; /* jarak antar baris */
+    margin-bottom: 30px; /* jarak bawah */
+    color: #475569; /* abu kebiruan */
+}
+
+/* tombol di hero */
+.hero-buttons {
+    display: flex; /* sejajar */
+    gap: 20px; /* jarak antar tombol */
+}
+
+/* bagian kanan hero */
+.hero-right {
+    flex: 1; /* ambil ruang sama */
+}
+
+/* card gambar */
+.hero-card {
+    background: #a3b18a; /* background hijau sage */
+    padding: 20px; /* ruang dalam */
+    border-radius: 30px; /* sudut melengkung besar */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* bayangan */
+}
+
+/* gambar */
+.hero-card img {
+    width: 100%; /* lebar penuh container */
+    border-radius: 20px; /* sudut melengkung */
+}
+
+/* ================= FEATURES ================= */
+.features {
+    padding: 100px 8%; /* jarak section */
+}
+
+/* judul features */
+.features h2 {
+    text-align: center; /* tengah */
+    margin-bottom: 60px; /* jarak bawah */
+    font-size: 42px; /* ukuran besar */
+}
+
+/* container fitur */
+.feature-container {
+    display: flex; /* horizontal */
+    gap: 30px; /* jarak antar card */
+}
+
+/* card fitur */
+.feature-card {
+    background: white; /* background putih */
+    padding: 40px; /* ruang dalam */
+    border-radius: 25px; /* sudut melengkung */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); /* bayangan ringan */
+}
+
+/* judul card */
+.feature-card h3 {
+    margin-bottom: 20px; /* jarak bawah */
+}
+
+/* ================= DETECTION ================= */
+.detect-section {
+    padding: 40px 8%; /* jarak section */
+    display: flex; /* layout horizontal */
+    gap: 40px; /* jarak */
+}
+
+/* kamera */
+.camera-container {
+    flex: 2; /* lebih besar dari hasil */
+}
+
+/* hasil */
+.result-container {
+    flex: 1; /* lebih kecil */
+    background: white; /* background putih */
+    padding: 30px; /* ruang dalam */
+    border-radius: 25px; /* sudut */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); /* bayangan */
+}
+
+/* video */
+#video {
+    width: 100%; /* full width */
+    height: 500px; /* tinggi tetap */
+    background: black; /* background hitam */
+    border-radius: 25px; /* sudut */
+    object-fit: cover; /* isi proporsional */
+}
+
+/* tombol group */
+.button-group {
+    margin-top: 30px; /* jarak atas */
+    display: flex; /* horizontal */
+    justify-content: center; /* tengah */
+    gap: 20px; /* jarak */
+}
+
+/* hasil box */
+.result-box {
+    margin-top: 30px; /* jarak atas */
+}
+
+/* label hasil */
+.label {
+    color: #64748B; /* warna abu */
+    margin-bottom: 10px; /* jarak bawah */
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 1000px){
+
+    /* hero jadi vertikal */
+    .hero {
+        flex-direction: column;
+        padding-top: 50px;
+    }
+
+    /* feature jadi kolom */
+    .feature-container {
+        flex-direction: column;
+    }
+
+    /* detect jadi kolom */
+    .detect-section {
+        flex-direction: column;
+    }
+
+    /* judul mengecil */
+    .hero-left h1 {
+        font-size: 42px;
+    }
+
+    /* tombol jadi vertikal */
+    .button-group {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+}

@@ -1,0 +1,37 @@
+/* ================= HTML DOCUMENT ================= */
+/* Menentukan tipe dokumen HTML */
+<!DOCTYPE html>
+
+<html>
+<head>
+
+    <!-- Judul halaman di tab browser -->
+    <title>Live Detection</title>
+
+    <!-- Menghubungkan file CSS dari folder static (Flask) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<!-- ================= DETECTION SECTION ================= -->
+<!-- Bagian utama halaman live detection -->
+<section class="detect">
+
+    <!-- Judul halaman -->
+    <h1>Live AI Detection</h1>
+
+    <!-- Menampilkan video streaming dari backend Flask -->
+    <!-- 'video' adalah endpoint dari server Flask -->
+    <img src="{{ url_for('video') }}" class="camera">
+
+    <br><br>
+
+    <!-- Tombol kembali ke halaman utama -->
+    <a href="/" class="btn secondary">Back to Home</a>
+
+</section>
+
+</body>
+</html>

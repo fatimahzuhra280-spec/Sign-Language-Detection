@@ -1,0 +1,117 @@
+/* ================= BODY STYLE ================= */
+/* Mengatur tampilan dasar halaman */
+body{
+    margin:0; /* menghilangkan jarak default browser */
+    font-family: Arial; /* font utama */
+    background:#0b1220; /* warna background gelap */
+    color:white; /* warna teks putih */
+}
+
+/* ================= HERO SECTION ================= */
+/* Bagian utama halaman (landing section) */
+.hero{
+    height:100vh; /* tinggi penuh layar */
+    display:flex; /* menggunakan flexbox */
+    flex-direction:column; /* posisi elemen vertikal */
+    justify-content:center; /* posisi tengah vertikal */
+    align-items:center; /* posisi tengah horizontal */
+    text-align:center; /* teks rata tengah */
+    padding:20px; /* jarak dalam */
+    background:linear-gradient(135deg,#0f172a,#1e293b); /* gradasi background */
+}
+
+/* Judul utama hero */
+.hero h1{
+    font-size:55px; /* ukuran besar untuk headline */
+}
+
+/* Paragraf di hero */
+.hero p{
+    width:60%; /* lebar teks dibatasi agar rapi */
+    font-size:18px; /* ukuran teks */
+    opacity:0.8; /* efek transparan sedikit */
+}
+
+/* ================= BUTTON SECTION ================= */
+/* Container tombol */
+.buttons{
+    margin-top:20px; /* jarak atas dari teks */
+}
+
+/* Style dasar tombol */
+.btn{
+    padding:12px 25px; /* ukuran tombol */
+    margin:10px; /* jarak antar tombol */
+    border-radius:10px; /* sudut melengkung */
+    text-decoration:none; /* hilangkan underline */
+    display:inline-block; /* tampil seperti button */
+    transition:0.3s; /* animasi hover */
+}
+
+/* Tombol utama (hijau) */
+.primary{
+    background:#22c55e; /* warna hijau */
+    color:white; /* teks putih */
+}
+
+/* Tombol kedua (abu gelap) */
+.secondary{
+    background:#334155; /* warna abu kebiruan */
+    color:white; /* teks putih */
+}
+
+/* Efek hover tombol */
+.btn:hover{
+    transform:scale(1.05); /* membesar sedikit saat hover */
+}
+
+/* ================= SECTION ================= */
+/* Layout section umum */
+.section{
+    padding:80px 20px; /* jarak dalam section */
+    text-align:center; /* teks di tengah */
+}
+
+/* Section dengan background gelap */
+.dark{
+    background:#111827; /* warna latar lebih gelap */
+}
+
+/* Grid untuk card */
+.grid{
+    display:flex; /* layout fleksibel */
+    justify-content:center; /* posisi tengah horizontal */
+    gap:20px; /* jarak antar card */
+    flex-wrap:wrap; /* jika kecil pindah baris */
+    margin-top:30px; /* jarak atas */
+}
+
+/* Card item */
+.card{
+    background:#1e293b; /* warna background card */
+    padding:25px; /* ruang dalam */
+    border-radius:12px; /* sudut melengkung */
+    width:200px; /* lebar card tetap */
+}
+
+/* ================= DETECT SECTION ================= */
+/* Area kamera/deteksi */
+.detect{
+    text-align:center; /* teks rata tengah */
+    padding:40px; /* jarak dalam */
+}
+
+/* Tampilan kamera */
+.camera{
+    width:800px; /* lebar kamera */
+    border-radius:15px; /* sudut melengkung */
+    border:3px solid #22c55e; /* border hijau */
+}
+
+/* ================= FOOTER ================= */
+/* Bagian bawah halaman */
+footer{
+    text-align:center; /* teks tengah */
+    padding:20px; /* jarak dalam */
+    background:#0f172a; /* warna footer gelap */
+}
